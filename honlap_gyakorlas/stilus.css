@@ -1,0 +1,27 @@
+/* Táblázat beállításai */
+table {
+        border-collapse:collapse;  /* szegély összevonása*/
+      }
+td,th { 
+        border:1px solid black;   /* szegély beállítása */
+        padding: 10px;              /* kitöltés (belső margó) beállítása */  
+       }
+
+
+/* További beállítások a feladat szerint */
+       
+/* Stílus a Holdkráterek címsorhoz */
+h1 {
+        color: #00008B; /* sötétkék */
+        font-family: Arial, Verdana, sans-serif;
+}
+
+/* Ugyanaz a betűtípus a kettes címsorhoz */
+h2 {
+        font-family: Arial, Verdana, sans-serif;
+}
+
+/* Dőlt stílus a kért szöveghez */
+.dolt {
+        font-style: italic;
+}
